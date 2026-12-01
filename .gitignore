@@ -3,3 +3,7 @@
 Thumbs.db
 .venv/
 __pycache__/
+
+# Secrets: never commit (public repo)
+.env*
+!.env.example
